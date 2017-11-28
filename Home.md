@@ -6,4 +6,5 @@
 [Home Assistant + 树莓派：强大的智能家居系统](https://sspai.com/post/38849?winzoom=1)
 
 [树莓派 + Home Assistant + HomeKit 从零开始打造个人智能家居系统（3）：初步配置 Home Assistant](http://www.jianshu.com/p/bafba8054dd2)
+
 [树莓派-安装Android 镜像文件](https://rtandroid.embedded.rwth-aachen.de/downloads/raspberry-pi/)
