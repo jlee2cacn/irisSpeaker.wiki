@@ -2,3 +2,4 @@
 功能包含 控制智能硬件硬件，查询物业费
 
 [培训热词](https://snowboy.kitt.ai/) 
+[Home Assistant + 树莓派：强大的智能家居系统](https://sspai.com/post/38849?winzoom=1)
