@@ -14,3 +14,5 @@
 [登录slack](https://mycroftai.slack.com/messages)
 
 [登录mycroft社区](https://chat.mycroft.ai/community/channels/town-square)
+
+[音素查询](http://www.speech.cs.cmu.edu/cgi-bin/cmudict)
