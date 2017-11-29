@@ -12,3 +12,5 @@
 [树莓派-安装Android 镜像文件](https://rtandroid.embedded.rwth-aachen.de/downloads/raspberry-pi/)
 
 [登录slack](https://mycroftai.slack.com/messages)
+
+[登录mycroft社区](https://chat.mycroft.ai/community/channels/town-square)
